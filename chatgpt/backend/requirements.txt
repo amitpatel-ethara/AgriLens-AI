@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+google-generativeai
+google-auth
+redis
+httpx
+python-multipart
