@@ -46,11 +46,9 @@ DEV_MOCK_TOKEN = "dev-mock-token"
 # ──────────────────────────────────────────────
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-print("GEMINI_API_KEY==>", GEMINI_API_KEY)
 GOOGLE_CLIENT_ID = os.getenv("GOOGLE_CLIENT_ID")
 # Free tier models (try in order if one fails)
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
-print("GEMINI_MODEL==>", GEMINI_MODEL)
 FALLBACK_MODELS = ["gemini-1.5-flash", "gemini-1.5-pro"]
 SESSION_TTL_HOURS = int(os.getenv("SESSION_TTL_HOURS", "24"))
 MAX_MESSAGE_LENGTH = 2000
@@ -404,6 +402,7 @@ async def get_current_user_info(user: dict = Depends(get_current_user)):
         "message_count": session["message_count"],
         "session_created_at": session["created_at"],
     }
+
 
 
 # ──────────────────────────────────────────────
